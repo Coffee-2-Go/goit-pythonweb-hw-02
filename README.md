@@ -6,6 +6,7 @@
 
 - `git clone https://github.com/Coffee-2-Go/goit-pythonweb-hw-02`
 - `cd goit-pythonweb-hw-02`
+- rename `.env.example` to `.env`, set your environment variable values
 - `docker-compose up --build`
 - open [localhost:8000](http://localhost:8000/)
 
